@@ -12,7 +12,7 @@
 
 3. MEAN
    → Average value
-   Formula: Sum / Count
+   Formula: Sum / Counts
 
 4. MEDIAN
    → Middle value after sorting
