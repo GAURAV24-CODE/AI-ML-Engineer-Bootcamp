@@ -26,5 +26,4 @@ git add "MODULE_04_PROFESSIONAL_PYTHON_AND_PROJECTS/DAY_29_Logging_and_Debugging
 git commit -m "Update Day 29 Logging and Debugging Information"
 git push origin master
 
-git add "MODULE_04_PROFESSIONAL_PYTHON_AND_PROJECTS/DAY_29_Logging_and_Debugging/mindmap.txt"
-gi
+git add "MODU
