@@ -26,5 +26,5 @@ git add 15-Database-Design/Transactions.md
 git commit -m "Add Database Transactions Notes"
 git push origin master
 
-git add 15-Database-Design/image-1.png
+git add 15-Database-Design
 "
