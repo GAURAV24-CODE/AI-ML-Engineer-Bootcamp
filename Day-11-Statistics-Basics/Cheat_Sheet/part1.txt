@@ -15,7 +15,7 @@
    Formula: Sum / Counts
 
 4. MEDIAN
-   → Middle value after sorting
+   → Middle value after sort
 
 5. MODE
    → Most frequently occurring value
