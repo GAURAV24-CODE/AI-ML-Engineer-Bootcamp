@@ -10,7 +10,7 @@ These concepts form the foundation for writing algorithms, solving coding interv
 
 ---
 
-# 📚 Topics Covered
+# 📚 Topics Covereds
 
 ## ✅ Conditional Statements
 
