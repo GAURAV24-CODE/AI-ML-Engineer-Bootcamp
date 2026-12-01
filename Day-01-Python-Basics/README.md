@@ -12,7 +12,7 @@ This repository contai my **Day 1** learning journey, where I  am built a strong
 - ✅ Type Casting
 - ✅ Basic Problem So
 
-## 📂 Project Structure
+## 📂 Project Structuress
 
 ```
 📓 Notebook
