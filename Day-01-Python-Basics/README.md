@@ -10,7 +10,7 @@ This repository contai my **Day 1** learning journey, where I  am built a strong
 - ✅ User Input & Output
 - ✅ Operator
 - ✅ Type Casting
-- ✅ Basic Problem So
+- ✅ Basic Problem Solving
 
 ## 📂 Project Structuress
 
