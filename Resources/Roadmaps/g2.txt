@@ -23,8 +23,4 @@ git commit -m "Update Day 18 Python Practice Mindmap"
 git push origin master
 
 git add "MODULE_04_PROFESSIONAL_PYTHON_AND_PROJECTS/DAY_29_Logging_and_Debugging/info.md"
-git commit -m "Update Day 29 Logging and Debugging Information"
-git push origin master
-
-git add "MODULE_04_PROFESSIONAL_PYTHON_AND_PROJECTS/DAY_29_Logging_and_Debugging/mindmap.txt"
-git co
+gi
