@@ -4,13 +4,5 @@ git push origin master
 
 git add 09-String-Functions/Cheatsheet.md
 git commit -m "Update String Functions Cheatsheet"
-git push origin master
 
-git add 11-CTEs/IQ.txt
-git commit -m "Update CTE Interview Questions"
-git push origin master
-
-git add 11-CTEs/README.md
-git commit
-git add 15-Database-
 
