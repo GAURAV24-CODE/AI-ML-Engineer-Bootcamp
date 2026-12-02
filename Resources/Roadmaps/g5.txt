@@ -2,7 +2,4 @@ dfmmvcm  git add "08-Set-Operations/Cheatsheet.md"
 git commit -m "Update Set Operations cheatsheet"
 git push origin master
 
-git add "08-Set-Operations/README.md"
-git commit -m "Update Set Operations README"
-git p
 
