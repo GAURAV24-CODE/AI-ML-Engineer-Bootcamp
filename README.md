@@ -79,7 +79,7 @@ Every day contains:
 
 ---
 
-# 🗂 Repository Structu
+# 🗂 Repository Structure 
 
 ```text
 AI-ML-Engineer-Bootcamp/
