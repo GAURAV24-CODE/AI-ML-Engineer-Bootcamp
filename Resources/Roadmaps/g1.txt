@@ -2,7 +2,4 @@ mm jjjjnnjnjngit add 08-Set-Operations/Cheatsheet.md
 git commit -m "Update Set Operations Cheatsheet"
 git push origin master
 
-git add 09-String-Functions/Cheatsheet.md
-git commit -m "Update String Functions Cheatsheet"
-
 
