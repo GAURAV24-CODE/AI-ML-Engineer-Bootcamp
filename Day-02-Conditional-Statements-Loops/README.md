@@ -12,7 +12,7 @@ These concepts form the foundation for writing algorithms, solving coding interv
 
 # 📚 Topics Covereds
 
-## ✅ Conditional Statementsss
+## ✅ Conditional Statements
 
 * if Statement
 * if-else Statement
