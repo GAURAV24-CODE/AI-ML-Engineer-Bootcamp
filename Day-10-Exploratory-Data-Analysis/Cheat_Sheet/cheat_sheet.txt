@@ -9,7 +9,7 @@ EDA = Explore → Clean → Analyze → Visualize → Insightsssss
    tail()    → last rows
    info()    → types + non-nl valuexx
    describe()→ statistics
-   nunique() → unique countss
+   nunique() → unique counts
 
 3. DATA CLEANING
    Missing    → isnull().sum()
