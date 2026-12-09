@@ -4,13 +4,4 @@ git push origin master
 
 git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_02_Variables_and_Data_Types/mindmap.txt"
 git commit -m "Update Day 02 Variables and Data Types Mindmap"
-git push origin master
-ush origin master
-
-git add "MODU
-git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_18_Python_Practice_and_Problem_Solving/mindmap.txt"
-git commit -m "Update Day 18 Python Practice Mindmap"
-git push origin master
-
-git add "MODULE_04_PROFESSIONAL_PYTHON_AND_PROJECTS/DAY_29_Logging_and_Debugging/info.md"
-git 
+git
