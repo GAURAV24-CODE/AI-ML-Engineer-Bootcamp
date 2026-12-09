@@ -1,5 +1,3 @@
-dfmmvcm  git add "08-Set-Operations/Cheatsheet.md"
-git commit -m "Update Set Operations cheatsheet"
-git push origin master
+
 
 
