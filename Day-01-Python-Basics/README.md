@@ -7,7 +7,7 @@ This repository contai my **Day 1** learning journey, where I  am built a strong
 
 - ✅ Python Fundamentals
 - ✅ Variables & Data Types
-- ✅ User Input & Output
+- ✅ User Input & Outp
 - ✅ Operator
 - ✅ Type Casting
 - ✅ Basic Problem Solvingss
