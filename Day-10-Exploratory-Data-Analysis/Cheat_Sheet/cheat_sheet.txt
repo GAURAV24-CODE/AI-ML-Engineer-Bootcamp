@@ -7,7 +7,7 @@ EDA = Explore → Clean → Analyze → Visualize → Insightsssss
    shape     → rows & columns
    head()    → first rows
    tail()    → last rows
-   info()    → types + non-nl valuexx
+   info()    → types + non-nl value
    describe()→ statistics
    nunique() → unique counts
 
