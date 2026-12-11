@@ -1,7 +1,0 @@
-git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_01_Introduction_to_Python/mindmap.txt"
-git commit -m "Update Day 01 Python Introduction Mindmap"
-git push origin master
-
-git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_02_Variables_and_Data_Types/mindmap.txt"
-git commit -m "Update Day 02 Variables and Data Types Mindmap"
-git
