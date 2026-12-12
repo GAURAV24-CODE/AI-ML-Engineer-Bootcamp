@@ -1,1 +1,1 @@
-git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_01_Introduction_to_Python/mindmap.txt"
+git add "MODULE_
