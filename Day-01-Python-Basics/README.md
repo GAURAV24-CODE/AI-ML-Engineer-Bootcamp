@@ -16,7 +16,7 @@ This repository contai my **Day 1** learning journey, where I  am built a strong
 
 ```
 📓 Notebook
-💻 Practice Code
+💻 Practice Codessss
 📝 Exercises
 ✅ Solutions
 📄 Assignment
