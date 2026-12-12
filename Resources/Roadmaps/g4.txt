@@ -30,10 +30,4 @@ git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_06_Strings/mindmap.txt"
 git commit -m "Update Day 06 Strings Mindmap"
 git push origin master
 
-git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_07_Lists/mindmap.txt"
-git commit -m "Update Day 07 Lists Mindmap"
-git push origin master
-
-git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_18_Python_Practice_and_Problem_Solving/mindmap.txt"
-
-g
+git a
