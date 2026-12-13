@@ -1,1 +1,1 @@
-git add "MODULE_
+git add
