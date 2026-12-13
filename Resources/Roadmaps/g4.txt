@@ -24,10 +24,3 @@ git push origin master
 
 git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_06_Strings/info.md"
 git commit -m "Update Day 06 Strings Information"
-git push origin master
-
-git add "MODULE_01_PYTHON_FUNDAMENTALS/DAY_06_Strings/mindmap.txt"
-git commit -m "Update Day 06 Strings Mindmap"
-git push origin master
-
-git a
