@@ -8,7 +8,7 @@
 
 2. SAMPLE
    → Small part of population
-   Example: 50 students
+   Example: 50 studentssss
 
 3. MEAN
    → Average value
