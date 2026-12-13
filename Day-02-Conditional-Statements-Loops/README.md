@@ -16,7 +16,7 @@ These concepts form the foundation for writing algorithms, solving coding interv
 
 * if Statement
 * if-else Statement
-* if-elif-else Statementsss
+* if-elif-else Statements
 * Nested if
 * Comparison Operators
 * Logical Operators
