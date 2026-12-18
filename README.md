@@ -3,7 +3,7 @@
 </p>
 
 
-<h1 align="center">🚀 AI/ML Engineer Bootcamp</h1>
+<h1 align="center">🚀 AI/ML Enginer Bootcamp</h1>
 
 <p align="center">
   <strong>45-Day Hands-on Leaning Journey to Become an AI Engineer, Machine Learning Engineer & Data Scientist</strong>
