@@ -10,8 +10,7 @@ This repository contai my **Day 1** learning journey, where I  am built a strong
 - ✅ User Input & Outp
 - ✅ Operator
 - ✅ Type Casting
-- ✅ Basic Problem Solvings
-
+- ✅ Basic Problem Solvingsl
 ## 📂 Project sss
 
 ```
